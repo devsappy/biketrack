@@ -1,0 +1,19 @@
+{
+  "name": "biker-live-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Next.js app where two bikers connect via a room code and share their live location on a map.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1"
+  }
+}
